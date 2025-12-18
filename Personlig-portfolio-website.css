@@ -1,0 +1,2046 @@
+
+/*Rcoleta font*/ 
+@font-face {
+    font-family: 'Recoleta';  /* Name you’ll use in CSS */
+    src: url('Recoleta-RegularDEMO.woff') format('opentype'); /* Match your folder path */
+    font-weight: normal;
+    font-style: normal;
+}
+
+
+/*tan-nimbus font*/ 
+@font-face {
+    font-family: 'tan-nimbus';  /* Name you’ll use in CSS */
+    src: url('tan-nimbus.woff') format('opentype'); /* Match your folder path */
+    font-weight: normal;
+    font-style: normal;
+}
+
+
+
+
+/*fikser white space & baggrundsbilled*/ 
+body {
+  margin: 0;
+  padding: 0;
+   background-color: rgb(252, 239, 223) ;
+}
+
+/*navigations knapperne*/ 
+.work {
+  position: fixed;
+  background: red;
+  color: white;
+  padding: 10px 22px;
+  border-radius: 6px;
+  font-size: 18px;
+  width: fit-content;
+  margin: 10px;
+  top: 5%;
+  left: 89.5%;
+  z-index: 99999; /*its on top of everything */ 
+  transition: background 0.3s; /* Smooth transition */
+  text-decoration: none; /* fjerner understregen i teksten, når der tilføjes en anchor point*/
+}
+/*ændrer farver når man hover*/ 
+.work:hover {
+  background: rgb(0, 0, 0);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+
+.about{position: fixed;
+  background: red;
+color: white;
+padding: 10px 22px;
+border-radius: 6px;
+font-size: 18px;
+width:fit-content;
+margin:10px;
+top:5%;
+left:83%;
+z-index:99999; 
+transition: background 0.3s; 
+  text-decoration: none;
+}
+
+.about:hover {
+  background: rgb(0, 0, 0);
+}
+
+.lets-talk{position: fixed;
+  background: red;
+color: white;
+padding: 10px 55px;
+border-radius: 6px;
+font-size: 18px;
+width:fit-content;
+margin:10px;
+top:11%;
+left:83%;
+z-index:99999;
+transition: background 0.3s; 
+  text-decoration: none;
+}
+.lets-talk:hover {
+  background: rgb(0, 0, 0);
+}
+
+
+/*side 1*/ 
+/*fikser whitespace mellem side 1 og 2*/ 
+img {
+  display: block;
+}
+
+
+
+.intro img {
+  width: 100%;
+  height: 100vh;
+  object-fit: cover;
+}
+
+header {
+  position: relative;
+}
+
+/* port */
+header .portfolio-side-text1 {
+  position: absolute; /* Position relative to the header */
+  top: 29%;           /* vertical position */
+  left: 67%;          /* horizontal position */
+  color: rgb(255, 0, 0);
+  font-size: 8rem;
+  font-weight: 1000;
+  font-family: 'Recoleta', sans-serif; /*  font */
+  text-align: center;
+}
+/* folio */
+header .portfolio-side-text2 {
+  position: absolute; /* Position relative to the header */
+  top: 44%;           /* vertical position */
+  left: 67%;          /* horizontal position */
+  color: rgb(255, 0, 0);
+  font-size: 8rem;
+  font-weight: 1000;
+  font-family: 'Recoleta', sans-serif; /*  font */
+  text-align: center;
+}
+
+
+/* Mathias Huu */
+header .portfolio-side-text3 {
+  position: absolute; /* Position relative to the header */
+  top: 61%;           /* vertical position */
+  left: 67%;          /* horizontal position */
+  color: rgb(0, 0, 0);
+  font-size: 1.5rem;
+  font-weight: 400;
+  font-family: 'Recoleta', sans-serif; /*  font */
+  text-align: center;
+}
+
+/* Multimediadesigner */
+header .portfolio-side-text4 {
+  position: absolute; /* Position relative to the header */
+  top: 61%;           /* vertical position */
+  left: 78%;          /* horizontal position */
+  color: rgb(0, 0, 0);
+  font-size: 1.5rem;
+  font-weight: 400;
+  font-family: 'Recoleta', sans-serif; /*  font */
+  text-align: center;
+}
+
+
+/* Fikser top&left % position */
+.hello {
+  position: relative; /* Everything becomes relative */
+}
+/* Hello - side 2*/
+.hello .Hello-text{
+  position: absolute; /* Position relative to the header */
+  top: 22%;           /* vertical position */
+  left: 9%;          /* horizontal position */
+
+  color: rgb(255, 0, 0);
+  font-size: 8rem;
+  font-weight: 1000;
+  font-family: 'Recoleta', sans-serif; /*  font */
+  text-align: center;
+}
+
+.hello .Beskrivelse{
+  position: absolute;       /* position over the image */
+  top: 40%;                 /* adjust vertical position */
+  left: 8%;                /* adjust horizontal position */
+  
+  font-size: 1.5rem;        /* text size */
+  font-weight: 700;         /* make text bold */
+  font-family: 'Recoleta', sans-serif;
+  color: rgb(0, 0, 0);
+  text-align: left;         /* align text inside the box */
+  
+  max-width: 40%;           /* width of the text box */
+  line-height: 1.5;         /* spacing between lines */
+  padding: 1rem 1.5rem;     /* space inside the box */
+}
+
+.hello img {
+  width: 100%;
+  height: 100vh;
+  object-fit: cover;
+}
+
+/* about me  - side 2 */
+.about-me{position: relative;}
+
+.about-me img {
+  width: 100%;
+  height: 100vh;
+  object-fit: cover;
+}
+
+.Education-text {
+  position: absolute;       /* position over the image */
+  top: 10%;                 /* vertical position */
+  left: 54%;                /* horizontal position */
+
+  color: rgb(255, 0, 0);
+  font-size: 4rem;
+  font-weight: 900;         
+  font-family: 'tan-nimbus', sans-serif;
+  text-align: center;
+}
+
+
+
+.Skills-text {
+  position: absolute;       /* position over the image */
+  top: 48%;                 /* vertical position */
+  left: 54%;                /* horizontal position */
+
+  color: rgb(255, 0, 0);
+  font-size: 4rem;
+  font-weight: 900;         
+  font-family: 'tan-nimbus', sans-serif;
+  text-align: center;
+}
+.Works-text {
+  position: absolute;       /* position over the image */
+  top: 90%;                 /* vertical position */
+  left: 42%;                /* horizontal position */
+
+  color: rgb(255, 0, 0);
+  font-size: 4rem;
+  font-weight: 900;         
+  font-family: 'tan-nimbus', sans-serif;
+  text-align: center;
+}
+
+
+
+.about-me .Mathiashuu-v2{
+  position: absolute;       /* position over the image */
+  top: 47%;                 /* vertical position */
+  left: 12%;                /* horizontal position */
+ 
+  color: rgb(0, 0, 0);
+  font-size: 1rem;
+  font-weight: 900;        
+  font-family: 'Recoleta', sans-serif;
+  text-align: center;
+}
+
+.about-me .alder{
+  position: absolute;       /* position over the image */
+  top: 47%;                 /* vertical position */
+  left: 22%;                /* horizontal position */
+  
+  color: rgb(0, 0, 0);
+  font-size: 1rem;
+  font-weight: 900;        
+  font-family: 'Recoleta', sans-serif;
+  text-align: center;
+}
+
+
+/* Odense tekniske gymnasium start - slut */
+.about-me .gym-år{
+  position: absolute;       /* position over the image */
+  top: 23%;                 /* vertical position */
+  left: 54%;                /* horizontal position */
+
+  color: rgb(0, 0, 0);
+  font-size: 1.2rem;
+  font-weight: 900;         
+  font-family: 'Recoleta', sans-serif;
+  text-align: center;
+}
+
+.about-me .OTG{
+  position: absolute;       /* position over the image */
+  top: 29%;                 /* vertical position */
+  left: 55%;                /* horizontal position */
+ 
+  color:  rgb(143, 70, 70);
+  font-size: 1.2rem;
+  font-weight: 900;         
+  font-family: 'Recoleta', sans-serif;
+  text-align: center;
+}
+
+.about-me .Design-focus{
+  position: absolute;       /* position over the image */
+  top: 36%;                 /* vertical position */
+  left: 55%;                /* horizontal position */
+
+  color: rgb(0, 0, 0);
+  font-size: 1.2rem;
+  font-weight: 900;        
+  font-family: 'Recoleta', sans-serif;
+  text-align: center;
+}
+
+/* UCL start - slut */
+.about-me .ucl-år{
+  position: absolute;       /* position over the image */
+  top: 23%;                 /* vertical position */
+  left: 77%;                /* horizontal position */
+
+  color: rgb(0, 0, 0);
+  font-size: 1.2rem;
+  font-weight: 900;         
+  font-family: 'Recoleta', sans-serif;
+  text-align: center;
+}
+
+.about-me .ucl{
+  position: absolute;       /* position over the image */
+  top: 29%;                 /* vertical position */
+  left: 78%;                /* horizontal position */
+/
+  color: rgb(143, 70, 70);
+  font-size: 1.2rem;
+  font-weight: 900;         
+  font-family: 'Recoleta', sans-serif;
+  text-align: center;
+}
+
+.about-me .Multimediadesigner{
+  position: absolute;       /* position over the image */
+  top: 36%;                 /* vertical position */
+  left: 78%;                /* horizontal position */
+
+  color: rgb(0, 0, 0);
+  font-size: 1.2rem;
+  font-weight: 900;        
+  font-family: 'Recoleta', sans-serif;
+  text-align: center;
+}
+
+/* Skills punkterne */
+.about-me .Digital-illustrations{
+  position: absolute;       /* position over the image */
+  top: 60%;                 /* vertical position */
+  left: 54%;                /* horizontal position */
+
+  color: rgb(0, 0, 0);
+  font-size: 1.2rem;
+  font-weight: 900;         
+  font-family: 'Recoleta', sans-serif;
+  text-align: center;
+}
+
+.about-me .Paintings-skills{
+  position: absolute;       /* position over the image */
+  top: 65%;                 /* vertical position */
+  left: 54%;                /* horizontal position */
+
+  color: rgb(0, 0, 0);
+  font-size: 1.2rem;
+  font-weight: 900;         
+  font-family: 'Recoleta', sans-serif;
+  text-align: center;
+}
+
+.about-me .Figma{
+  position: absolute;       /* position over the image */
+  top: 70%;                 /* vertical position */
+  left: 54%;                /* horizontal position */
+
+  color: rgb(0, 0, 0);
+  font-size: 1.2rem;
+  font-weight: 900;         
+  font-family: 'Recoleta', sans-serif;
+  text-align: center;
+}
+.about-me .Blender{
+  position: absolute;       /* position over the image */
+  top: 75%;                 /* vertical position */
+  left: 54%;                /* horizontal position */
+
+  color: rgb(0, 0, 0);
+  font-size: 1.2rem;
+  font-weight: 900;         
+  font-family: 'Recoleta', sans-serif;
+  text-align: center;
+}
+
+.about-me .CSP{
+  position: absolute;       /* position over the image */
+  top: 60%;                 /* vertical position */
+  left: 78%;                /* horizontal position */
+
+  color: rgb(0, 0, 0);
+  font-size: 1.2rem;
+  font-weight: 900;         
+  font-family: 'Recoleta', sans-serif;
+  text-align: center;
+}
+
+.about-me .Procreate{
+  position: absolute;       /* position over the image */
+  top: 65%;                 /* vertical position */
+  left: 78%;                /* horizontal position */
+
+  color: rgb(0, 0, 0);
+  font-size: 1.2rem;
+  font-weight: 900;         
+  font-family: 'Recoleta', sans-serif;
+  text-align: center;
+}
+
+.about-me .Premiere-pro{
+  position: absolute;       /* position over the image */
+  top: 70%;                 /* vertical position */
+  left: 78%;                /* horizontal position */
+
+  color: rgb(0, 0, 0);
+  font-size: 1.2rem;
+  font-weight: 900;         
+  font-family: 'Recoleta', sans-serif;
+  text-align: center;
+}
+
+.about-me .Indesign{
+  position: absolute;       /* position over the image */
+  top: 75%;                 /* vertical position */
+  left: 78%;                /* horizontal position */
+
+  color: rgb(0, 0, 0);
+  font-size: 1.2rem;
+  font-weight: 900;         
+  font-family: 'Recoleta', sans-serif;
+  text-align: center;
+}
+
+
+/* Side 4 - paintings */
+.side-4-paintings {
+  position: relative;
+}
+
+.side-4-paintings .portfolio-side-4-baggrund {
+  width: 100%;
+  height: 100vh;
+  object-fit: cover;
+}
+
+.side-4-paintings .painting-1 {
+  position: absolute;      /* makes it float on top of the background */
+  top: 30%;                /* change this to move up/down */
+  left: 5%;               /* change this to move left/right */
+  
+  width: 450px;            /* change size */
+  height: auto;            /* keeps proportions */
+}
+.side-4-paintings .painting-2 {
+  position: absolute;      /* makes it float on top of the background */
+  top: 30%;                /* change this to move up/down */
+  left: 40%;               /* change this to move left/right */
+  
+  width: 460px;            /* change size */
+  height: auto;            /* keeps proportions */
+}
+
+/* Side 4 - Text */
+.side-4-paintings .en{
+  position: absolute;       /* position over the image */
+  top: 5%;                 /* adjust vertical position */
+  left: 74%;                /* adjust horizontal position */
+ 
+  
+  font-size: 6rem;        /* text size */
+  font-weight: 700;         /* make text bold */
+  font-family: 'Recoleta', sans-serif;
+  color: rgb(0, 0, 0);
+  text-align: left;         /* align text inside the box */
+  
+  max-width: 40%;           /* width of the text box */
+  line-height: 1.5;         /* spacing between lines */
+  padding: 1rem 1.5rem;     /* space inside the box */
+}
+
+
+.side-4-paintings .paintings-text{
+  position: absolute;       /* position over the image */
+  top: 30%;                 /* adjust vertical position */
+  left: 74%;                /* adjust horizontal position */
+
+  
+  font-size: 2.5rem;        /* text size */
+  font-weight: 200;         /* make text bold */
+  font-family: 'tan-nimbus', sans-serif;
+  color: rgb(255, 0, 0);
+  text-align: left;         /* align text inside the box */
+  
+  max-width: 40%;           /* width of the text box */
+  line-height: 1.5;         /* spacing between lines */
+  padding: 1rem 1.5rem;     /* space inside the box */
+}
+
+.side-4-paintings .Freetime{
+  position: absolute;       /* position over the image */
+  top: 60%;                 /* adjust vertical position */
+  left: 74%;                /* adjust horizontal position */
+
+  
+  font-size: 1.5rem;        /* text size */
+  font-weight: 200;         /* make text bold */
+  font-family: 'Recoleta', sans-serif;
+  color: rgb(0, 0, 0);
+  text-align: left;         /* align text inside the box */
+  
+  max-width: 15%;           /* width of the text box */
+  line-height: 1;         /* spacing between lines */
+  padding: 1rem 1.5rem;     /* space inside the box */
+}
+
+.side-4-paintings .painting-værktøj{
+  position: absolute;       /* position over the image */
+  top: 45%;                 /* adjust vertical position */
+  left: 74%;                /* adjust horizontal position */
+
+  
+  font-size: 1.8rem;        /* text size */
+  font-weight: 200;         /* make text bold */
+  font-family: 'Recoleta', sans-serif;
+  color: rgb(0, 0, 0);
+  text-align: left;         /* align text inside the box */
+  
+  max-width: 15%;           /* width of the text box */
+  line-height: 1;         /* spacing between lines */
+  padding: 1rem 1.5rem;     /* space inside the box */
+}
+
+
+
+
+/* Side 5 - Skethces */
+.side-5-sketches {
+  position: relative;
+}
+.side-5-sketches .portfolio-side-5-baggrund {
+  width: 100%;
+  height: 100vh;
+  object-fit: cover;
+}
+
+/* Side 5 - Text */
+.side-5-sketches .to{
+  position: absolute;       /* position over the image */
+  top: 5%;                 /* adjust vertical position */
+  left: 8%;                /* adjust horizontal position */
+
+  
+  font-size: 6rem;        /* text size */
+  font-weight: 700;         /* make text bold */
+  font-family: 'Recoleta', sans-serif;
+  color: rgb(0, 0, 0);
+  text-align: left;         /* align text inside the box */
+  
+  max-width: 40%;           /* width of the text box */
+  line-height: 1.5;         /* spacing between lines */
+  padding: 1rem 1.5rem;     /* space inside the box */
+}
+.side-5-sketches .sketches{
+  position: absolute;       /* position over the image */
+  top: 30%;                 /* adjust vertical position */
+  left: 8%;                /* adjust horizontal position */
+
+  
+  font-size: 2.5rem;        /* text size */
+  font-weight: 200;         /* make text bold */
+  font-family: 'tan-nimbus', sans-serif;
+  color: rgba(66, 60, 44);
+  text-align: left;         /* align text inside the box */
+  
+  max-width: 40%;           /* width of the text box */
+  line-height: 1.5;         /* spacing between lines */
+  padding: 1rem 1.5rem;     /* space inside the box */
+}
+
+.side-5-sketches .freetime-sketches{
+  position: absolute;       /* position over the image */
+  top: 60%;                 /* adjust vertical position */
+  left: 8%;                /* adjust horizontal position */
+
+  
+  font-size: 1.5rem;        /* text size */
+  font-weight: 200;         /* make text bold */
+  font-family: 'Recoleta', sans-serif;
+  color: rgb(0, 0, 0);
+  text-align: left;         /* align text inside the box */
+  
+  max-width: 15%;           /* width of the text box */
+  line-height: 1;         /* spacing between lines */
+  padding: 1rem 1.5rem;     /* space inside the box */
+}
+
+.side-5-sketches .sketches-værktøj{
+  position: absolute;       /* position over the image */
+  top: 45%;                 /* adjust vertical position */
+  left: 8%;                /* adjust horizontal position */
+
+  
+  font-size: 1.8rem;        /* text size */
+  font-weight: 200;         /* make text bold */
+  font-family: 'Recoleta', sans-serif;
+  color: rgb(0, 0, 0);
+  text-align: left;         /* align text inside the box */
+  
+  max-width: 15%;           /* width of the text box */
+  line-height: 1;         /* spacing between lines */
+  padding: 1rem 1.5rem;     /* space inside the box */
+}
+
+
+
+.side-5-sketches .sketch-1 {
+  position: absolute;      /* makes it float on top of the background */
+  top: 20%;                /* change this to move up/down */
+  left: 25%;               /* change this to move left/right */
+  
+  width: 300px;            /* change size */
+  height: auto;            /* keeps proportions */
+}
+.side-5-sketches .sketch-2 {
+  position: absolute;      /* makes it float on top of the background */
+  top: 20%;                /* change this to move up/down */
+  left: 50%;               /* change this to move left/right */
+  
+  width: 300px;            /* change size */
+  height: auto;            /* keeps proportions */
+}
+.side-5-sketches .sketch-3 {
+  position: absolute;      /* makes it float on top of the background */
+  top: 20%;                /* change this to move up/down */
+  left: 75%;               /* change this to move left/right */
+  
+  width: 300px;            /* change size */
+  height: auto;            /* keeps proportions */
+}
+
+
+
+/* Side 6 - poster */
+.side-6-poster {
+  position: relative;
+}
+.side-6-poster .portfolio-side-6-baggrund {
+  width: 100%;
+  height: 100vh;
+  object-fit: cover;
+}
+.side-6-poster .poster {
+  position: absolute;      /* makes it float on top of the background */
+  top: 7%;                /* change this to move up/down */
+  left: 18%;               /* change this to move left/right */
+  
+  width: 400px;            /* change size */
+  height: auto;            /* keeps proportions */
+}
+.side-6-poster .tre{
+  position: absolute;       /* position over the image */
+  top: 5%;                 /* adjust vertical position */
+  left: 74%;                /* adjust horizontal position */
+
+  
+  font-size: 6rem;        /* text size */
+  font-weight: 700;         /* make text bold */
+  font-family: 'Recoleta', sans-serif;
+  color: rgb(0, 0, 0);
+  text-align: left;         /* align text inside the box */
+  
+  max-width: 40%;           /* width of the text box */
+  line-height: 1.5;         /* spacing between lines */
+  padding: 1rem 1.5rem;     /* space inside the box */
+}
+
+.side-6-poster .poster-text{
+  position: absolute;       /* position over the image */
+  top: 30%;                 /* adjust vertical position */
+  left: 74%;                /* adjust horizontal position */
+
+  
+  font-size: 2.5rem;        /* text size */
+  font-weight: 200;         /* make text bold */
+  font-family: 'tan-nimbus', sans-serif;
+  color: rgb(254	172	83);
+  text-align: left;         /* align text inside the box */
+  
+  max-width: 40%;           /* width of the text box */
+  line-height: 1.5;         /* spacing between lines */
+  padding: 1rem 1.5rem;     /* space inside the box */
+}
+
+.side-6-poster .poster-design {
+  position: absolute;       /* position over the image */
+  top: 60%;                 /* adjust vertical position */
+  left: 73.8%;                /* adjust horizontal position */
+
+  
+  font-size: 1.5rem;        /* text size */
+  font-weight: 200;         /* make text bold */
+  font-family: 'Recoleta', sans-serif;
+  color: rgb(0, 0, 0);
+  text-align: left;         /* align text inside the box */
+  
+  max-width: 15%;           /* width of the text box */
+  line-height: 1;         /* spacing between lines */
+  padding: 1rem 1.5rem;     /* space inside the box */
+}
+
+.side-6-poster .poster-værktøj {
+  position: absolute;       /* position over the image */
+  top: 45%;                 /* adjust vertical position */
+  left: 73.8%;                /* adjust horizontal position */
+ 
+  
+  font-size: 1.8rem;        /* text size */
+  font-weight: 200;         /* make text bold */
+  font-family: 'Recoleta', sans-serif;
+  color: rgb(0, 0, 0);
+  text-align: left;         /* align text inside the box */
+  
+  max-width: 15%;           /* width of the text box */
+  line-height: 1;         /* spacing between lines */
+  padding: 1rem 1.5rem;     /* space inside the box */
+}
+
+
+
+/* Side 7 - concept design */
+.side-7-conceptdesign {
+  position: relative;
+}
+.side-7-conceptdesign .portfolio-side-7-baggrund {
+  width: 100%;
+  height: 100vh;
+  object-fit: cover;
+}
+
+.side-7-conceptdesign .concept-design {
+  position: absolute;      /* makes it float on top of the background */
+  top: 7%;                /* change this to move up/down */
+  left: 52%;               /* change this to move left/right */
+  
+  width: 400px;            /* change size */
+  height: auto;            /* keeps proportions */
+}
+
+.side-7-conceptdesign .fire{
+  position: absolute;       /* position over the image */
+  top: 5%;                 /* adjust vertical position */
+  left: 8%;                /* adjust horizontal position */
+
+  
+  font-size: 6rem;        /* text size */
+  font-weight: 700;         /* make text bold */
+  font-family: 'Recoleta', sans-serif;
+  color: rgb(0, 0, 0);
+  text-align: left;         /* align text inside the box */
+  
+  max-width: 40%;           /* width of the text box */
+  line-height: 1.5;         /* spacing between lines */
+  padding: 1rem 1.5rem;     /* space inside the box */
+}
+.side-7-conceptdesign .concept-text{
+  position: absolute;       /* position over the image */
+  top: 30%;                 /* adjust vertical position */
+  left: 8%;                /* adjust horizontal position */
+
+  
+  font-size: 2.5rem;        /* text size */
+  font-weight: 200;         /* make text bold */
+  font-family: 'tan-nimbus', sans-serif;
+  color: rgba(30	138	195);
+  text-align: left;         /* align text inside the box */
+  
+  max-width: 40%;           /* width of the text box */
+  line-height: 1.5;         /* spacing between lines */
+  padding: 1rem 1.5rem;     /* space inside the box */
+}
+
+.side-7-conceptdesign .conceptdesign-text{
+  position: absolute;       /* position over the image */
+  top: 60%;                 /* adjust vertical position */
+  left: 8%;                /* adjust horizontal position */
+
+  
+  font-size: 1.5rem;        /* text size */
+  font-weight: 200;         /* make text bold */
+  font-family: 'Recoleta', sans-serif;
+  color: rgb(0, 0, 0);
+  text-align: left;         /* align text inside the box */
+  
+  max-width: 15%;           /* width of the text box */
+  line-height: 1;         /* spacing between lines */
+  padding: 1rem 1.5rem;     /* space inside the box */
+}
+
+.side-7-conceptdesign .concept-værktøj{
+  position: absolute;       /* position over the image */
+  top: 45%;                 /* adjust vertical position */
+  left: 8%;                /* adjust horizontal position */
+
+  
+  font-size: 1.8rem;        /* text size */
+  font-weight: 200;         /* make text bold */
+  font-family: 'Recoleta', sans-serif;
+  color: rgb(0, 0, 0);
+  text-align: left;         /* align text inside the box */
+  
+  max-width: 15%;           /* width of the text box */
+  line-height: 1;         /* spacing between lines */
+  padding: 1rem 1.5rem;     /* space inside the box */
+}
+
+/* Side 8 - concept design */
+.side-8-illustrations {
+  position: relative;
+}
+.side-8-illustrations .portfolio-side-8-baggrund {
+  width: 100%;
+  height: 100vh;
+  object-fit: cover;
+}
+
+.side-8-illustrations .illustrations-billed{
+  position: absolute;      /* makes it float on top of the background */
+  top: 25%;                /* change this to move up/down */
+  left: 14%;               /* change this to move left/right */
+  
+  width: 850px;            /* change size */
+  height: auto;            /* keeps proportions */
+}
+
+
+
+.side-8-illustrations .fem{
+  position: absolute;       /* position over the image */
+  top: 5%;                 /* adjust vertical position */
+  left: 74%;                /* adjust horizontal position */
+
+  
+  font-size: 6rem;        /* text size */
+  font-weight: 700;         /* make text bold */
+  font-family: 'Recoleta', sans-serif;
+  color: rgb(0, 0, 0);
+  text-align: left;         /* align text inside the box */
+  
+  max-width: 40%;           /* width of the text box */
+  line-height: 1.5;         /* spacing between lines */
+  padding: 1rem 1.5rem;     /* space inside the box */
+}
+
+.side-8-illustrations .illustrations-text-en{
+  position: absolute;       /* position over the image */
+  top: 30%;                 /* adjust vertical position */
+  left: 74%;                /* adjust horizontal position */
+
+  
+  font-size: 2.5rem;        /* text size */
+  font-weight: 200;         /* make text bold */
+  font-family: 'tan-nimbus', sans-serif;
+  color: rgb(0, 0, 0);
+  text-align: left;         /* align text inside the box */
+  
+  max-width: 40%;           /* width of the text box */
+  line-height: 1.5;         /* spacing between lines */
+  padding: 1rem 1.5rem;     /* space inside the box */
+}
+
+.side-8-illustrations .illustrations-text-to {
+  position: absolute;       /* position over the image */
+  top: 60%;                 /* adjust vertical position */
+  left: 73.8%;                /* adjust horizontal position */
+
+  
+  font-size: 1.5rem;        /* text size */
+  font-weight: 200;         /* make text bold */
+  font-family: 'Recoleta', sans-serif;
+  color: rgb(0, 0, 0);
+  text-align: left;         /* align text inside the box */
+  
+  max-width: 15%;           /* width of the text box */
+  line-height: 1;         /* spacing between lines */
+  padding: 1rem 1.5rem;     /* space inside the box */
+}
+
+.side-8-illustrations .illustrations-værktøj {
+  position: absolute;       /* position over the image */
+  top: 45%;                 /* adjust vertical position */
+  left: 73.8%;                /* adjust horizontal position */
+  
+
+  font-size: 1.8rem;        /* text size */
+  font-weight: 200;         /* make text bold */
+  font-family: 'Recoleta', sans-serif;
+  color: rgb(0, 0, 0);
+  text-align: left;         /* align text inside the box */
+  
+  max-width: 15%;           /* width of the text box */
+  line-height: 1;         /* spacing between lines */
+  padding: 1rem 1.5rem;     /* space inside the box */
+}
+
+/* Side 9 -  3d modeller */
+
+.side-9-3dmodeller {
+  position: relative;
+}
+.side-9-3dmodeller .portfolio-side-9-baggrund {
+  width: 100%;
+  height: 100vh;
+  object-fit: cover;
+}
+
+
+.side-9-3dmodeller .modeller-billed-en{
+  position: absolute;      /* makes it float on top of the background */
+  top: 5%;                /* change this to move up/down */
+  left: 55%;               /* change this to move left/right */
+  
+  width: 550px;            /* change size */
+  height: auto;            /* keeps proportions */
+}
+
+.side-9-3dmodeller .modeller-billed-to{
+  position: absolute;      /* makes it float on top of the background */
+  top: 50%;                /* change this to move up/down */
+  left: 25%;               /* change this to move left/right */
+  
+  width: 550px;            /* change size */
+  height: auto;            /* keeps proportions */
+}
+
+.side-9-3dmodeller .seks{
+  position: absolute;       /* position over the image */
+  top: 5%;                 /* adjust vertical position */
+  left: 8%;                /* adjust horizontal position */
+
+  
+  font-size: 6rem;        /* text size */
+  font-weight: 700;         /* make text bold */
+  font-family: 'Recoleta', sans-serif;
+  color: rgb(0, 0, 0);
+  text-align: left;         /* align text inside the box */
+  
+  max-width: 40%;           /* width of the text box */
+  line-height: 1.5;         /* spacing between lines */
+  padding: 1rem 1.5rem;     /* space inside the box */
+}
+
+.side-9-3dmodeller  .modeller-tekst-en{
+  position: absolute;       /* position over the image */
+  top: 30%;                 /* adjust vertical position */
+  left: 8%;                /* adjust horizontal position */
+ 
+  
+  font-size: 2rem;        /* text size */
+  font-weight: 200;         /* make text bold */
+  font-family: 'tan-nimbus', sans-serif;
+  color: rgba(30	138	195);
+  text-align: left;         /* align text inside the box */
+  
+  max-width: 40%;           /* width of the text box */
+  line-height: 1.5;         /* spacing between lines */
+  padding: 1rem 1.5rem;     /* space inside the box */
+}
+
+.side-9-3dmodeller  .modeller-tekst-to{
+  position: absolute;       /* position over the image */
+  top: 60%;                 /* adjust vertical position */
+  left: 8%;                /* adjust horizontal position */
+
+  
+  font-size: 1.5rem;        /* text size */
+  font-weight: 200;         /* make text bold */
+  font-family: 'Recoleta', sans-serif;
+  color: rgb(0, 0, 0);
+  text-align: left;         /* align text inside the box */
+  
+  max-width: 15%;           /* width of the text box */
+  line-height: 1;         /* spacing between lines */
+  padding: 1rem 1.5rem;     /* space inside the box */
+}
+.side-9-3dmodeller  .modeller-værktøj{
+  position: absolute;       /* position over the image */
+  top: 45%;                 /* adjust vertical position */
+  left: 8%;                /* adjust horizontal position */
+
+  
+  font-size: 1.8rem;        /* text size */
+  font-weight: 200;         /* make text bold */
+  font-family: 'Recoleta', sans-serif;
+  color: rgb(0, 0, 0);
+  text-align: left;         /* align text inside the box */
+  
+  max-width: 15%;           /* width of the text box */
+  line-height: 1;         /* spacing between lines */
+  padding: 1rem 1.5rem;     /* space inside the box */
+}
+
+
+
+
+/* Contact section */
+.contact-section {
+  padding: 6rem 2rem;
+  background-color: rgb(252, 239, 223);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.contact-title {
+  font-family: 'tan-nimbus', sans-serif;
+  font-size: 3rem;
+  color: rgb(255, 0, 0);
+}
+
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  width: 100%;
+  max-width: 500px;
+}
+
+.contact-form input,
+.contact-form textarea {
+  font-family: 'Recoleta', sans-serif;
+  font-size: 1rem;
+  padding: 1rem;
+  border: 2px solid black;
+  background: transparent;
+
+}
+
+
+
+.contact-form button {
+  font-family: 'Recoleta', sans-serif;
+  font-size: 1rem;
+  padding: 1rem;
+  background: red;
+  color: white; 
+
+  transition: background 0.3s;
+}
+
+
+
+/* Footer section */
+.footer-section {
+  background-color: rgb(252, 239, 223);
+  border-top: 2px solid black;
+  display: flex;
+  justify-content: center;
+}
+
+.footer-content {
+  display: flex;
+  gap: 4rem;
+  text-align: center;
+}
+
+.footer-item {
+  font-family: 'Recoleta', sans-serif;
+  font-size: 1.1rem;
+  color: black;
+}
+
+.footer-item span {
+  font-family: 'tan-nimbus', sans-serif;
+  font-size: 1.2rem;
+  color: rgb(255, 0, 0);
+}
+
+
+/* Tablet resize */
+
+
+@media (max-width: 768px) {
+
+  /* resize of backgground images */
+  .intro img,
+  .hello img,
+  .about-me img,
+   .side-4-paintings .portfolio-side-4-baggrund,
+  .side-5-sketches .portfolio-side-5-baggrund,
+  .side-6-poster .portfolio-side-6-baggrund,
+  .side-7-conceptdesign .portfolio-side-7-baggrund,
+  .side-8-illustrations .portfolio-side-8-baggrund,
+  .side-9-3dmodeller .portfolio-side-9-baggrund
+  {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+  }
+  
+
+
+    /* SIZING OF ALL IMAGES BESIDES BAGGRUND IMAGES */
+    /* Painting 1 */
+.side-4-paintings .painting-1 {
+  position: absolute;
+  top: 10%;
+  left: 25%;
+  width: 250px;
+  height: auto;
+}
+
+/* Painting 2 */
+.side-4-paintings .painting-2 {
+  position: absolute;
+  top: 55%;
+  left: 25%;
+  width: 250px;
+  height: auto;
+}
+
+
+
+  /* sketches  */
+.side-5-sketches .sketch-1 {
+  position: absolute;
+  top: 25%;
+  left: 35%;
+  width: 150px;
+  height: auto;
+}
+
+.side-5-sketches .sketch-2 {
+  position: absolute;
+  top: 25%;
+  left: 58%;
+  width: 150px;
+  height: auto;
+}
+
+.side-5-sketches .sketch-3 {
+  position: absolute;
+  top: 25%;
+  left: 80%;
+  width: 150px;
+  height: auto;
+}
+  /* poster  */
+.side-6-poster .poster {
+  position: absolute;
+  top: 5%;
+  left: 20%;
+  width: 200px;
+  height: auto;
+}
+.side-7-conceptdesign .concept-design {
+  position: absolute;
+  top: 15%;
+  left: 55%;
+  width: 200px;
+  height: auto;
+}
+
+.side-8-illustrations .illustrations-billed {
+  position: absolute;
+  top: 30%;
+  left: 10%;
+  width: 450px;
+  height: auto;
+}
+
+.side-9-3dmodeller .modeller-billed-en {
+  position: absolute;
+  top: 10%;
+  left: 55%;
+  width: 300px;
+  height: auto;
+}
+
+.side-9-3dmodeller .modeller-billed-to {
+  position: absolute;
+  top: 55%;
+  left: 35%;
+  width: 300px;
+  height: auto;
+}
+
+
+  /* --- FRONT PAGE TEXT (port / folio / name / title) --- */
+  header .portfolio-side-text1 {
+    top: 32%;
+    left: 70%;
+    font-size: 5rem;
+  }
+
+  header .portfolio-side-text2 {
+    top: 50%;
+    left: 70%;
+    font-size: 5rem;
+  }
+
+  header .portfolio-side-text3 {
+    top: 70%;
+    left: 70%;
+    font-size: 0.8rem;
+  white-space: nowrap;
+  }
+
+  header .portfolio-side-text4 {
+    top: 70%;
+    left: 82%;
+    font-size: 0.8rem;
+      white-space: nowrap;
+  }
+
+  /* --- HELLO PAGE TEXT --- */
+  .hello .Hello-text {
+    top: 20%;
+    left: 10.5%;
+    font-size: 5rem;
+  }
+
+  .hello .Beskrivelse {
+    top: 35%;
+    left: 8%;
+  
+    width: 50%;
+    font-size: 0.8rem;
+  }
+
+  /* --- ABOUT ME PAGE TITLES --- */
+  .about-me .Mathiashuu-v2 {
+    top: 46%;
+    left: 12%;
+    font-size: 0.8rem;  
+  }
+
+  .about-me .alder {
+    top: 46%;
+    left: 25%;
+    font-size: 0.8rem;
+  }
+
+  .about-me .Education-text {
+    top: 14%;
+    left: 55%;
+    font-size: 2.5rem;
+  }
+
+  .about-me .Skills-text {
+    top: 46%;
+    left: 55%;
+    font-size: 2.5rem;
+  }
+
+  .about-me .Works-text {
+    top: 85%;
+    left: 40%;
+    font-size: 2.5rem;
+  }
+/* --- ABOUT ME – EDUCATION --- */
+.about-me .gym-år {
+  top: 25%;
+  left: 55%;
+  font-size: 0.8rem;
+}
+
+.about-me .OTG {
+  top: 30%;
+  left: 56%;
+  font-size: 0.8rem;
+}
+
+.about-me .Design-focus {
+  top: 35%;
+  left: 56%;
+  font-size: 0.8rem;
+}
+
+.about-me .ucl-år {
+  top: 25%;
+  left: 80%;
+  font-size: 0.8rem;
+}
+
+.about-me .ucl {
+  top: 30%;
+  left: 81%;
+  font-size: 0.8rem;
+}
+
+.about-me .Multimediadesigner {
+  top: 35%;
+  left: 81%;
+  font-size: 0.8rem;
+}
+
+/* --- ABOUT ME – SKILLS --- */
+.about-me .Digital-illustrations {
+  top: 60%;
+  left: 55%;
+  font-size: 0.8rem;
+}
+
+.about-me .Paintings-skills {
+  top: 64%;
+  left: 55%;
+  font-size: 0.8rem;
+}
+
+.about-me .Figma {
+  top: 68%;
+  left: 55%;
+  font-size: 0.8rem;
+}
+
+.about-me .Blender {
+  top: 72%;
+  left: 55%;
+  font-size: 0.8rem;
+}
+
+.about-me .CSP {
+  top: 60%;
+  left: 80%;
+  font-size: 0.8rem;
+}
+
+.about-me .Procreate {
+  top: 64%;
+  left: 80%;
+  font-size: 0.8rem;
+}
+
+.about-me .Premiere-pro {
+  top: 68%;
+  left: 80%;
+  font-size: 0.8rem;
+}
+
+.about-me .Indesign {
+  top: 72%;
+  left: 80%;
+  font-size: 0.8rem;
+}
+
+/* --- PAINTINGS PAGE TEXT --- */
+
+.side-4-paintings .en {
+  position: absolute;
+  top: 2%;
+  left: 72%;
+  font-size: 5rem;
+}
+
+.side-4-paintings .paintings-text {
+  position: absolute;
+  top: 30%;
+  left: 72%;
+  font-size: 2rem;
+}
+
+.side-4-paintings .Freetime {
+  position: absolute;
+  top: 70%;
+  left: 72%;
+  font-size: 1rem;
+}
+
+.side-4-paintings .painting-værktøj {
+  position: absolute;
+  top: 50%;
+  left: 72%;
+  font-size: 1.5rem;
+}
+
+/* --- SKETCHES PAGE TEXT --- */
+
+.side-5-sketches .to {
+  position: absolute;
+  top: 2%;
+  left: 5%;
+  font-size: 5rem;
+}
+
+.side-5-sketches .sketches {
+  position: absolute;
+  top: 30%;
+  left: 5%;
+  font-size: 2rem;
+}
+
+.side-5-sketches .freetime-sketches {
+  position: absolute;
+  top: 70%;
+  left: 5%;
+  font-size: 1rem;
+}
+
+.side-5-sketches .sketches-værktøj {
+  position: absolute;
+  top: 50%;
+  left: 5%;
+  font-size: 1.5rem;
+}
+
+
+
+/* --- POSTER PAGE TEXT --- */
+
+.side-6-poster .tre {
+  position: absolute;
+  top: 2%;
+  left: 72%;
+  font-size: 5rem;
+}
+
+.side-6-poster .poster-text {
+  position: absolute;
+  top: 30%;
+  left: 72%;
+  font-size: 2rem;
+}
+
+.side-6-poster .poster-design {
+  position: absolute;
+  top: 70%;
+  left: 72%;
+  font-size: 1rem;
+}
+
+.side-6-poster .poster-værktøj {
+  position: absolute;
+  top: 50%;
+  left: 72%;
+  font-size: 1.5rem;
+}
+
+
+
+
+/* --- CONCEPT DESIGN PAGE TEXT --- */
+
+.side-7-conceptdesign .fire {
+  position: absolute;
+  top: 2%;
+  left: 5%;
+  font-size: 5rem;
+}
+
+.side-7-conceptdesign .concept-text {
+  position: absolute;
+  top: 30%;
+  left: 5%;
+  font-size: 2rem;
+}
+
+.side-7-conceptdesign .conceptdesign-text {
+  position: absolute;
+  top: 70%;
+  left: 5%;
+  font-size: 1rem;
+}
+
+.side-7-conceptdesign .concept-værktøj {
+  position: absolute;
+  top: 50%;
+  left: 5%;
+  font-size: 1.5rem;
+}
+
+
+/* --- ILLUSTRATIONS PAGE TEXT --- */
+
+.side-8-illustrations .fem {
+  position: absolute;
+  top: 2%;
+  left: 72%;
+  font-size: 5rem;
+}
+
+.side-8-illustrations .illustrations-text-en {
+  position: absolute;
+  top: 30%;
+  left: 72%;
+  font-size: 2rem;
+}
+
+.side-8-illustrations .illustrations-text-to {
+  position: absolute;
+  top: 70%;
+  left: 72%;
+  font-size: 1rem;
+}
+
+.side-8-illustrations .illustrations-værktøj{
+  position: absolute;
+  top: 50%;
+  left: 72%;
+  font-size: 1.5rem;
+}
+
+/* --- 3D MODELS PAGE TEXT --- */
+
+.side-9-3dmodeller .seks {
+  position: absolute;
+  top: 2%;
+  left: 5%;
+  font-size: 5rem;
+}
+
+.side-9-3dmodeller .modeller-tekst-en {
+  position: absolute;
+  top: 30%;
+  left: 5%;
+  font-size: 2rem;
+}
+
+.side-9-3dmodeller .modeller-tekst-to {
+  position: absolute;
+  top: 70%;
+  left: 5%;
+  font-size: 1rem;
+}
+
+
+.side-9-3dmodeller .modeller-værktøj {
+  position: absolute;
+  top: 50%;
+  left: 5%;
+  font-size: 1.5rem;
+}
+
+
+/* --- navigaition resize --- */
+.work {
+  top: 2%;
+  left: 72%;
+  font-size: 1rem;
+}
+
+.about {
+  top: 2%;
+  left: 83%;
+  font-size: 1rem;
+}
+
+.lets-talk {
+  top: 7%;
+  left: 72%;
+  font-size: 1rem;
+}
+}
+
+
+
+
+
+/* Phone resize */
+
+@media (max-width: 480px) {
+
+  /* resize of backgground images */
+  .intro img,
+  .hello img,
+  .about-me img,
+   .side-4-paintings .portfolio-side-4-baggrund,
+  .side-5-sketches .portfolio-side-5-baggrund,
+  .side-6-poster .portfolio-side-6-baggrund,
+  .side-7-conceptdesign .portfolio-side-7-baggrund,
+  .side-8-illustrations .portfolio-side-8-baggrund,
+  .side-9-3dmodeller .portfolio-side-9-baggrund
+  {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+  }
+  
+
+
+    /* SIZING OF ALL IMAGES BESIDES BAGGRUND IMAGES */
+    /* Painting 1 */
+.side-4-paintings .painting-1 {
+  position: absolute;
+  top: 10%;
+  left: 25%;
+  width: 120px;
+
+}
+
+/* Painting 2 */
+.side-4-paintings .painting-2 {
+  position: absolute;
+  top: 55%;
+  left: 25%;
+  width: 120px;
+
+}
+
+
+
+  /* sketches  */
+.side-5-sketches .sketch-1 {
+  position: absolute;
+  top: 25%;
+  left: 35%;
+  width: 80px;
+
+}
+
+.side-5-sketches .sketch-2 {
+  position: absolute;
+  top: 25%;
+  left: 58%;
+  width: 80px;
+
+}
+
+.side-5-sketches .sketch-3 {
+  position: absolute;
+  top: 25%;
+  left: 80%;
+  width: 80px;
+ 
+}
+  /* poster  */
+.side-6-poster .poster {
+  position: absolute;
+  top: 5%;
+  left: 12%;
+  width: 110px;
+  
+}
+.side-7-conceptdesign .concept-design {
+  position: absolute;
+  top: 15%;
+  left: 55%;
+  width: 110px;
+  
+}
+
+.side-8-illustrations .illustrations-billed {
+  position: absolute;
+  top: 25%;
+  left: 8%;
+  width: 240px;
+
+}
+
+.side-9-3dmodeller .modeller-billed-en {
+  position: absolute;
+  top: 10%;
+  left: 55%;
+  width: 145px;
+
+}
+
+.side-9-3dmodeller .modeller-billed-to {
+  position: absolute;
+  top: 55%;
+  left: 35%;
+  width: 145px;
+
+}
+
+
+  /* --- FRONT PAGE TEXT (port / folio / name / title) --- */
+  header .portfolio-side-text1 {
+    top: 15%;
+    left: 65%;
+    font-size: 4rem;
+  }
+
+  header .portfolio-side-text2 {
+    top: 43%;
+    left: 65%;
+    font-size: 4rem;
+  }
+
+  header .portfolio-side-text3 {
+    top: 73%;
+    left: 66%;
+    font-size: 0.5rem;
+  white-space: nowrap;
+  }
+
+  header .portfolio-side-text4 {
+    top: 73%;
+    left: 80%;
+    font-size: 0.5rem;
+      white-space: nowrap;
+  }
+
+  /* --- HELLO PAGE TEXT --- */
+  .hello .Hello-text {
+    top: 12%;
+    left: 10%;
+    font-size: 4rem;
+  }
+
+  .hello .Beskrivelse {
+    top: 35%;
+    left: 5%;
+    max-width: 120%;
+    width: 35%;
+    font-size: 0.55rem;
+  }
+
+  /* --- ABOUT ME PAGE TITLES --- */
+  .about-me .Mathiashuu-v2 {
+    top: 47%;
+    left: 12%;
+    font-size: 0.4rem;  
+  }
+
+  .about-me .alder {
+    top: 47%;
+    left: 23%;
+    font-size: 0.4rem;
+  }
+
+  .about-me .Education-text {
+    top: 13%;
+    left: 47%;
+    font-size: 1.5rem;
+  }
+
+  .about-me .Skills-text {
+    top: 48%;
+    left: 47%;
+    font-size: 1.5rem;
+  }
+
+  .about-me .Works-text {
+    top: 85%;
+    left: 40%;
+    font-size: 1.5rem;
+  }
+/* --- ABOUT ME – EDUCATION --- */
+.about-me .gym-år {
+  top: 25%;
+  left: 47%;
+  font-size: 0.5rem;
+}
+
+.about-me .OTG {
+  top: 30%;
+  left: 48%;
+  font-size: 0.5rem;
+}
+
+.about-me .Design-focus {
+  top: 35%;
+  left: 48%;
+  font-size: 0.5rem;
+}
+
+.about-me .ucl-år {
+  top: 25%;
+  left: 79%;
+  font-size: 0.5rem;
+}
+
+.about-me .ucl {
+  top: 30%;
+  left: 80%;
+  font-size: 0.5rem;
+}
+
+.about-me .Multimediadesigner {
+  top: 35%;
+  left: 80%;
+  font-size: 0.5rem;
+}
+
+/* --- ABOUT ME – SKILLS --- */
+.about-me .Digital-illustrations {
+  top: 60%;
+  left: 47%;
+  font-size: 0.5rem;
+}
+
+.about-me .Paintings-skills {
+  top: 64%;
+  left: 47%;
+  font-size: 0.5rem;
+}
+
+.about-me .Figma {
+  top: 68%;
+  left: 47%;
+  font-size: 0.5rem;
+}
+
+.about-me .Blender {
+  top: 72%;
+  left: 47%;
+  font-size: 0.5rem;
+}
+
+.about-me .CSP {
+  top: 60%;
+  left: 80%;
+  font-size: 0.5rem;
+  
+}
+
+.about-me .Procreate {
+  top: 64%;
+  left: 80%;
+  font-size: 0.5rem;
+}
+
+.about-me .Premiere-pro {
+  top: 68%;
+  left: 80%;
+  font-size: 0.5rem;
+  
+ 
+}
+
+.about-me .Indesign {
+  top: 72%;
+  left: 80%;
+  font-size: 0.5rem;
+}
+
+/* --- PAINTINGS PAGE TEXT --- */
+
+.side-4-paintings .en {
+  position: absolute;
+  top: 2%;
+  left: 67.5%;
+  font-size: 2.5rem;
+}
+
+.side-4-paintings .paintings-text {
+  position: absolute;
+  top: 30%;
+  left: 67.5%;
+  font-size: 1.1rem;
+}
+
+.side-4-paintings .Freetime {
+  position: absolute;
+  top: 70%;
+  left: 67.5%;
+  font-size: 0.5rem;
+}
+
+.side-4-paintings .painting-værktøj {
+  position: absolute;
+  top: 50%;
+  left: 67.5%;
+  font-size: 0.8rem;
+}
+
+/* --- SKETCHES PAGE TEXT --- */
+
+.side-5-sketches .to {
+  position: absolute;
+  top: 2%;
+  left: 2%;
+  font-size: 2.5rem;
+}
+
+.side-5-sketches .sketches {
+  position: absolute;
+  top: 30%;
+  left: 2%;
+  font-size: 1.1rem;
+}
+
+.side-5-sketches .freetime-sketches {
+  position: absolute;
+  top: 70%;
+  left: 2%;
+  font-size: 0.5rem;
+}
+
+.side-5-sketches .sketches-værktøj {
+  position: absolute;
+  top: 50%;
+  left: 2%;
+  font-size: 0.8rem;
+}
+
+
+
+/* --- POSTER PAGE TEXT --- */
+
+.side-6-poster .tre {
+  position: absolute;
+  top: 2%;
+  left: 67.5%;
+  font-size: 2.5rem;
+}
+
+.side-6-poster .poster-text {
+  position: absolute;
+  top: 30%;
+  left: 67.5%;
+  font-size: 1.1rem;
+}
+
+.side-6-poster .poster-design {
+  position: absolute;
+  top: 70%;
+  left: 67.5%;
+  font-size: 0.5rem;
+}
+
+.side-6-poster .poster-værktøj {
+  position: absolute;
+  top: 50%;
+  left: 67.5%;
+  font-size: 0.8rem;
+}
+
+
+
+
+/* --- CONCEPT DESIGN PAGE TEXT --- */
+
+.side-7-conceptdesign .fire {
+  position: absolute;
+  top: 2%;
+  left: 2%;
+  font-size: 2.5rem;
+}
+
+.side-7-conceptdesign .concept-text {
+  position: absolute;
+  top: 30%;
+  left: 2%;
+  font-size: 1.1rem;
+  max-width: 1000px;
+}
+
+.side-7-conceptdesign .conceptdesign-text {
+  position: absolute;
+  top: 70%;
+  left: 2%;
+  font-size: 0.5rem;
+  max-width: 100px;
+}
+
+.side-7-conceptdesign .concept-værktøj {
+  position: absolute;
+  top: 50%;
+  left: 2%;
+  font-size: 0.8rem;
+   max-width: 120px;
+}
+
+
+/* --- ILLUSTRATIONS PAGE TEXT --- */
+
+.side-8-illustrations .fem {
+  position: absolute;
+  top: 2%;
+  left: 67.5%;
+  font-size: 2.5rem;
+}
+
+.side-8-illustrations .illustrations-text-en {
+  position: absolute;
+  top: 30%;
+  left: 67.5%;
+  font-size: 1.1rem;
+}
+
+.side-8-illustrations .illustrations-text-to {
+  position: absolute;
+  top: 70%;
+  left: 67.5%;
+  font-size: 0.5rem;
+}
+
+.side-8-illustrations .illustrations-værktøj{
+  position: absolute;
+  top: 50%;
+  left: 67.5%;
+  font-size: 0.8rem;
+}
+
+/* --- 3D MODELS PAGE TEXT --- */
+
+.side-9-3dmodeller .seks {
+  position: absolute;
+  top: 2%;
+  left: 2%;
+  font-size: 2.5rem;
+}
+
+.side-9-3dmodeller .modeller-tekst-en {
+  position: absolute;
+  top: 30%;
+  left:2%;
+  font-size: 1.1rem;
+}
+
+.side-9-3dmodeller .modeller-tekst-to {
+  position: absolute;
+  top: 70%;
+  left: 2%;
+  font-size: 0.5rem;
+}
+
+
+.side-9-3dmodeller .modeller-værktøj {
+  position: absolute;
+  top: 50%;
+  left: 2%;
+  font-size: 0.8rem;
+}
+
+
+/* --- fjerner navigaition  --- */
+.work {
+  display: none;
+}
+
+.about {
+ display: none;
+}
+
+.lets-talk {
+display: none;
+}
+
+}
+
+.contact-title {
+ width: 350px;
+margin: 0px;
+}
+
+
